@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">MonPortfolio</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#logiciels">Logiciels</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Bonjour, Je suis KOUASSI Affoue Marina</h1>
+                    <p>Etudiante Dev web & Réseau informatique</p>
+                    
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="CV_Kouassi_affoué_marina.pdf" class="btn btn-primary" target="_blank">Voir mon CV</a>
+                        <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="photo-frame">
+                        <img src="moii.png" alt="ma photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <p>Étudiante en sciences informatiques, passionnée par le développement web et les technologies réseau. Curieuse et motivée, je développe mes compétences en HTML, CSS, PHP, et en administration réseau avec des outils comme VMware et Cisco Packet Tracer. Je suis à la recherche d’un stage pour mettre en pratique mes connaissances et contribuer à des projets concrets tout en continuant à apprendre dans un environnement professionnel.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences -->
+     <section id="competences">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML/CSS</h3>
+                    <p>Maîtrise avancée du HTML5 et CSS3 pour créer des interfaces modernes</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Développement d'applications interactives et dynamiques</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 30%"></div>
+                    </div>
+                </div><div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Maitrise les bases pour les programmations</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 20%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>LAN & VLAN</h3>
+                    <p>Configuration et segmentation de réseaux locaux avec VLANs</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>DHCP & DNS</h3>
+                    <p>Administration des services DHCP et DNS pour la gestion réseau</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Maintenance Préventive</h3>
+                    <p>Surveillance, mise à jour et optimisation des équipements réseau</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Routage & Switching</h3>
+                    <p>Configuration de routeurs, switches et protocoles de routage</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-ethernet"></i>
+                    <h3>Câblage Réseau</h3>
+                    <p>Installation et certification de câblages structurés Cat5e/Cat6</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 65%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Logiciels -->
+    <section id="logiciels">
+        <div class="container">
+            <h2 class="section-title">Logiciels Maîtrisés</h2>
+            <div class="logiciels-grid">
+                <div class="logiciel-item">
+                    <i class="fas fa-code"></i>
+                    <p>VS Code</p>
+                </div>
+                <div class="logiciel-item">
+                    <i class="fab fa-figma"></i>
+                    <p>Figma</p>
+                </div>
+                <div class="logiciel-item">
+                    <i class="fab fa-Cisco"></i>
+                    <p>Cisco Packet Tracer</p>
+                </div>
+                <div class="logiciel-item">
+                    <i class="fab fa-git-alt"></i>
+                    <p>Git</p>
+                </div>
+                <div class="logiciel-item">
+                    <i class="fa-brands fa-vmware"></i>
+                    <p>Vmware</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projets-grid">
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="projet-info">
+                        <h3>Projet E-commerce</h3>
+                        <p>Site de vente en ligne moderne avec panier d'achat.</p>
+                        <a href="#" class="btn btn-primary">Voir le projet</a>
+                    </div>
+                </div>
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="projet-info">
+                        <h3>Site Vitrine</h3>
+                        <p>Portfolio créatif</p>
+                        <a href="#" class="btn btn-primary">Voir le projet</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="sujet">Sujet</label>
+                    <input type="text" id="sujet" name="sujet" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MonPortfolio. Tous droits réservés.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:affouekouassi0720@gmail.com"><i class="fab fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
